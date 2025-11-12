@@ -1,0 +1,142 @@
+.ota{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 100px;
+    flex-wrap: wrap;
+}
+.T1, .T2, .T3, .T4, .T5, .T6, .T7, .T8, .T9, .T10, .T11, .T0{
+    background-color: blueviolet;
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    gap: 5px;
+    padding: 10px;
+}
+.tt{
+      height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;
+}
+.T1{
+    display: flex;
+}
+.T0{
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+} 
+.rr{
+   height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;
+    
+
+}
+.T2{
+  display: flex;
+  flex-wrap: wrap;
+}
+.bb{
+   height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;  
+}
+.T3{
+    display: flex; 
+    justify-content: space-between;  
+}
+.o{
+   height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;   
+} 
+.T4{
+    display:flex    ;
+}
+.l{
+    height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;
+        
+}
+.T5{
+    display: flex;
+    justify-content: end;
+}
+.g{
+     height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;
+}
+.T6{
+    display: flex;
+    justify-content: center;
+}
+.n{
+  height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;   
+}
+.T7{
+    display:flex;
+    justify-content: space-between;
+}
+.s{
+    height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;    
+}
+.T8{
+    display: flex;
+}
+.z{
+    height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;    
+}
+.T9{
+    display:flex;
+    align-items: end;
+}
+.b{
+  height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;    
+}  
+.T10{
+    display: flex;
+    align-items: center;
+     
+}
+.w{
+    height: 40px;
+    width: 40px;
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 1px solid;  
+}
+.T11{
+    display: flex;
+    justify-content: space-around;
+}
